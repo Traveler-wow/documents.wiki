@@ -25,7 +25,7 @@ CEPGP是一个团队分配方式EPGP的辅助插件。可以在Twitch下载。
 3. 左上角 Restore Standings， 把分数列表恢复成之前保存的某个配置。
 4. 左上角 View EPGP Traffic，转到 [成员 EPGP 变化历史] 页面。
 5. 左下角 Add Guide GP，给公会所有人加 GP 分数。
-6. 左下角 Decay Guide EPGP，给公会所有人的 EPGP 进行衰减。
+6. 左下角 Decay Guide EPGP，给公会所有人的 EPGP 进行衰减，可设置百分比。
 7. 右下角 Reset All EPGP Settings，删除所有 EPGP 设置。（没事请不要点它）
 
 ![成员分数列表](https://i.imgur.com/yU1qezA.jpg)
