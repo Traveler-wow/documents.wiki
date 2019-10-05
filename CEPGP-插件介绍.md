@@ -2,7 +2,7 @@ CEPGP是一个团队分配方式EPGP的辅助插件。可以在Twitch下载。
 项目在：https://github.com/Alumian/CEPGP-Retail
 
 ### 功能
-1. 把 EPGP 分数写入“公园备注”
+1. 把 EPGP 分数写入“官员备注”中。
 2. 有浏览 “官员备注” 权限的成员，可以在 “官员备注” 中查看自己的 EP GP 分数。
 3. 有修改 “官员备注” 权限的成员，可以调整他人的 EP GP 分数。
 4. 如果你是 master looter，插件会提醒你是否要在本次 raid 中使用此插件来分配装备。
