@@ -33,7 +33,7 @@ CEPGP是一个团队分配方式EPGP的辅助插件。可以在Twitch下载。
 ### 自定义GP装备价值权重
 点击右上角 Options 进入。
 1. 左上角 Import Settings，将 GP 设置为公会或团队中某个人的现有 GP 设置。
-2. 左上角 Override Settings，理论上是给某个物品设置 GP，还没有测试具体的使用方法。
+2. 左上角 Override Settings，理论上是给某个物品设置 GP，替换掉计算公式所给出的值。还没有测试具体的使用方法。
 3. 右上角 Raid Attendee，查看公会成员往期的出勤情况。
 4. 中间部分有装备 GP 的计算公式，设定初始 GP 值。
 5. Slot Weights 栏位的权重。
