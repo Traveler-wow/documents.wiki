@@ -37,7 +37,7 @@ CEPGP是一个团队分配方式EPGP的辅助插件。可以在Twitch下载。
 3. 右上角 Raid Attendee，查看公会成员往期的出勤情况。
 4. 中间部分有装备 GP 的计算公式，设定初始 GP 值。
 5. Slot Weights 栏位的权重。
-6. Allow Forced Synchronization from Rank：勾选后，你的配置会被更新为某个会阶的配置，比如随时和团长的配置保持一致。
+6. Allow Forced Synchronization from Rank：勾选后，你的配置会被更新为某个会阶的配置，比如随时和团长的配置保持一致。（截图较老没有这个功能，但实际插件有）
 7. Standby EP 替补的 EP。可以选择比例，按会阶发放还是按成员发放。
 
 ![自定义GP装备价值权重](https://i.imgur.com/Ca6ErH7.jpg)
