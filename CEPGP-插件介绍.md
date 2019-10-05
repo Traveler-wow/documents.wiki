@@ -21,7 +21,7 @@ CEPGP是一个团队分配方式EPGP的辅助插件。可以在Twitch下载。
 ### 成员分数列表
 /cepgp view 打开插件页面后，点击左上角 Guide 进入。
 1. 点击每位成员，可以加 EP GP 分数。
-2. 左上角 Save Standings，保存当前所有人的分数。
+2. 左上角 Save Standings，保存当前所有人的分数，并命名这个配置。
 3. 左上角 Restore Standings， 把分数列表恢复成之前保存的某个配置。
 4. 左上角 View EPGP Traffic，转到 [成员 EPGP 变化历史] 页面。
 5. 左下角 Add Guide GP，给公会所有人加 GP 分数。
