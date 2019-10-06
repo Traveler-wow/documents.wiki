@@ -9,13 +9,13 @@ CEPGP是一个团队分配方式EPGP的辅助插件。可以在Twitch下载。
 
 /cepgp view 打开插件页面
 
-/w 角色名 !info - 查看角色当前的 EP GP 分数
+/w 角色名 !info - 向该角色发送自己当前的 EP GP 分数
 
-/w 角色名 !infoguild - 查看角色当前的 EP GP 分数，和在公会内的优先级排名
+/w 角色名 !infoguild - 向该角色发送自己当前的 EP GP 分数，和在公会内的优先级排名
 
-/w 角色名 !inforaid - 查看角色当前的 EP GP 分数，和在团队内的优先级排名
+/w 角色名 !inforaid - 向该角色发送自己当前的 EP GP 分数，和在团队内的优先级排名
 
-/w 角色名 !infoclass - 查看角色当前的 EP GP 分数，和在团队内同职业中的优先级排名
+/w 角色名 !infoclass - 向该角色发送自己当前的 EP GP 分数，和在团队内同职业中的优先级排名
 
 
 ### 成员分数列表
